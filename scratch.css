@@ -19,4 +19,4 @@ th{background:#14213d;color:white;}
 .video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:14px;}
 .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
 .tableau-wrap{width:100%;height:650px;overflow:hidden;border-radius:14px;background:#f6f7fa;}
-.tableau-wrap iframe{width:100%;height:100%;border:0;}
+.tableau-wrap tableau-viz{width:100%;height:100%;display:block;}
