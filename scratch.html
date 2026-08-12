@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scratch Page | Learning Web Development</title>
 <link rel="stylesheet" href="scratch.css">
+<script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 </head>
 <body>
 <div class="topbar">
@@ -64,7 +65,12 @@
 <h2>Live Tableau visualization</h2>
 <p>This is a live embedded Tableau Public visualization rather than a screenshot. Interact with the chart directly in the page.</p>
 <div class="tableau-wrap">
-<iframe src="https://public.tableau.com/views/RegionalSampleWorkbook/RegionalSales?:showVizHome=no" title="Tableau Regional Sales visualization"></iframe>
+  <tableau-viz
+    id="tableauViz"
+    src="https://public.tableau.com/views/Superstore_embedded_800x800/Overview"
+    toolbar="bottom"
+    hide-tabs>
+  </tableau-viz>
 </div>
 <p class="note">If the visualization takes a few seconds to appear, allow the Tableau frame to finish loading.</p>
 </div>
