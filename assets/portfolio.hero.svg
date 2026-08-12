@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650">
+<defs>
+  <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#14213d"/>
+    <stop offset="100%" stop-color="#2f6fed"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="650" rx="34" fill="url(#g)"/>
+<circle cx="1010" cy="120" r="170" fill="#ffffff" opacity=".08"/>
+<circle cx="1080" cy="520" r="230" fill="#ffffff" opacity=".06"/>
+<g fill="none" stroke="#ffffff" stroke-width="7" opacity=".9">
+  <path d="M130 500V330h180v170M350 500V245h180v255M570 500V175h180v325"/>
+  <path d="M115 285l170-90 135 55 170-115 190 75" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#fff" font-family="Arial, Helvetica, sans-serif">
+  <text x="130" y="120" font-size="58" font-weight="700">ACCOUNTING + ANALYTICS</text>
+  <text x="132" y="165" font-size="27" opacity=".8">A portfolio built around business, data, and problem solving</text>
+</g>
+</svg>
