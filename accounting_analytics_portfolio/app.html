@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger Quest | Business Decision Simulator</title>
+<style>
+:root{--navy:#14213d;--blue:#2f6fed;--cream:#f5f7fb;--green:#1f8a5b;--red:#c94b4b;--ink:#172033;}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#eef3ff,#f8fafc);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--navy);color:#fff;padding:22px 24px}header .nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}header a{color:white;text-decoration:none;font-weight:700}
+main{max-width:1000px;margin:40px auto;padding:0 20px}.panel{background:white;border:1px solid #e4e9f1;border-radius:20px;box-shadow:0 12px 35px rgba(20,33,61,.08);padding:30px}
+h1{font-size:clamp(2rem,5vw,3.6rem);margin:.2em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:#6a7ba8;font-size:.78rem}
+.scenario{margin-top:25px;border-top:1px solid #e6eaf0;padding-top:25px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+button{border:0;border-radius:13px;padding:16px;text-align:left;background:#eef3ff;color:#18315f;font-weight:750;cursor:pointer;transition:.15s}
+button:hover{transform:translateY(-2px);background:#dce7ff}.choice small{display:block;font-weight:500;margin-top:6px;color:#60708d}
+button:disabled{cursor:not-allowed;opacity:.55;transform:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.stat{background:#f7f9fc;border-radius:14px;padding:15px}.stat b{display:block;font-size:1.5rem;margin-top:4px}
+.feedback{margin-top:20px;padding:18px;border-radius:14px;background:#f4f7fb}.good{border-left:6px solid var(--green)}.bad{border-left:6px solid var(--red)}
+#next{display:none;margin-top:16px;background:var(--navy);color:white;text-align:center}.result{text-align:center;padding:20px;background:#f5f8ff;border-radius:16px;margin-top:20px}
+@media(max-width:650px){.stats{grid-template-columns:1fr}.panel{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a href="scratch.html">← Scratch Page</a><span>LEDGER QUEST</span></div></header>
+<main>
+<section class="panel">
+<p class="eyebrow">AI-assisted mini web app</p>
+<h1>Ledger Quest</h1>
+<p>You're running a small business. Each round presents a realistic business decision. Choose an option, manage your cash, and see how your decisions affect the business.</p>
+<div class="stats">
+<div class="stat">Cash<b id="cash">$50,000</b></div>
+<div class="stat">Reputation<b id="rep">70</b>/100</div>
+<div class="stat">Score<b id="score">0</b></div>
+</div>
+<div class="scenario">
+<p class="eyebrow" id="round">Round 1 of 5</p>
+<h2 id="title"></h2><p id="description"></p>
+<div class="choices" id="choices"></div>
+<div class="feedback" id="feedback">Choose an option to continue.</div>
+<button id="next">Next decision →</button>
+<div id="result"></div>
+</div>
+</section>
+</main>
+<script>
+const rounds=[
+{title:"A supplier offers a discount",description:"You can pay $8,000 today for inventory worth $9,000, but it would reduce your cash cushion.",choices:[
+["Take the discount","Save $1,000, but reduce liquidity.",-8000,2,20],
+["Keep cash available","Pay later at full price.",0,0,5],
+["Buy half now","Get some savings while keeping more cash.",-4000,1,10]]},
+{title:"Your website needs an upgrade",description:"Customers are abandoning the checkout page. You can invest in a better checkout experience.",choices:[
+["Spend $5,000","Expected to improve customer satisfaction.",-5000,8,20],
+["Do nothing","Keep cash, but the problem remains.",0,-6,0],
+["Build a low-cost fix","Spend $1,500 and improve the biggest issue.",-1500,4,12]]},
+{title:"A key employee receives another offer",description:"A strong employee is considering leaving. You need to decide how to respond.",choices:[
+["Give a raise","Increase annual payroll by $6,000.",-6000,7,18],
+["Offer flexible scheduling","No direct cash cost, but improves work-life balance.",0,5,12],
+["Decline","Keep costs down but risk losing experience.",0,-8,5]]},
+{title:"Quarter-end reporting",description:"You discover a small reporting error before presenting results.",choices:[
+["Correct it immediately","Transparent reporting protects trust.",-500,10,25],
+["Hide it","The short-term numbers look better, but the risk is high.",0,-25,-20],
+["Investigate before deciding","Spend time verifying the scope.",-250,6,18]]},
+{title:"You have a surprise $7,500 windfall",description:"You can reinvest, save it, or use it to pay down an obligation.",choices:[
+["Reinvest in growth","Put the money toward marketing and new customers.",-7500,6,24],
+["Keep it as a reserve","Strengthen your emergency cushion.",7500,3,14],
+["Pay down debt","Reduce future interest and financial risk.",4000,5,20]]}
+];
+let i=0,cash=50000,rep=70,score=0,answered=false;
+const $=id=>document.getElementById(id);
+function money(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n)}
+function render(){
+answered=false;$("next").style.display="none";$("result").innerHTML="";
+$("round").textContent=`Round ${i+1} of ${rounds.length}`;
+$("title").textContent=rounds[i].title;$("description").textContent=rounds[i].description;
+$("feedback").className="feedback";$("feedback").textContent="Choose an option to continue.";
+$("choices").innerHTML="";
+rounds[i].choices.forEach((c,idx)=>{
+let b=document.createElement("button");b.className="choice";b.innerHTML=`${c[0]}<small>${c[1]}</small>`;
+b.onclick=()=>choose(idx);$("choices").appendChild(b);
+});
+updateStats();
+}
+function choose(idx){
+if(answered)return;answered=true;const c=rounds[i].choices[idx];
+cash+=c[2];rep=Math.max(0,Math.min(100,rep+c[3]));score+=c[4];
+document.querySelectorAll(".choice").forEach(b=>b.disabled=true);
+const positive=c[4]>=18;
+$("feedback").className="feedback "+(positive?"good":"bad");
+$("feedback").innerHTML=`<strong>${positive?"Strong decision.":"Trade-off accepted."}</strong> ${c[1]} Your current cash is ${money(cash)} and reputation is ${rep}/100.`;
+$("next").style.display="block";updateStats();
+}
+function updateStats(){$("cash").textContent=money(cash);$("rep").textContent=rep;$("score").textContent=score}
+$("next").onclick=()=>{i++;if(i<rounds.length)render();else finish()};
+function finish(){
+$("choices").innerHTML="";$("next").style.display="none";$("round").textContent="Simulation complete";
+$("title").textContent=score>=90?"Excellent operator":score>=65?"Solid business judgment":"Learning through trade-offs";
+$("description").textContent=`You finished with ${money(cash)} in cash, a reputation of ${rep}/100, and ${score} points.`;
+$("feedback").className="feedback good";$("feedback").innerHTML="<strong>What this demonstrates:</strong> business decisions rarely have a single perfect answer. Good decisions balance liquidity, reputation, risk, and long-term value.";
+$("result").innerHTML='<button onclick="location.reload()" style="width:100%;text-align:center;background:#14213d;color:white">Play again</button>';
+}
+render();
+</script>
+</body></html>
