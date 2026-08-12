@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional Portfolio | Accounting & Analytics</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html">Portfolio</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="resume.html">Résumé</a></li>
+<li class="nav-item"><a class="nav-link" href="scratch.html">Scratch Page</a></li>
+</ul></div></div></nav>
+
+<header class="hero">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-7">
+<p class="kicker text-white">Business • Data • Communication</p>
+<h1 class="display-3 fw-bold">Accounting & Analytics Portfolio</h1>
+<p class="lead fs-4 mt-3">A professional portfolio highlighting business education, teaching experience, analytical thinking, and practical technology skills.</p>
+<div class="d-flex gap-3 flex-wrap mt-4">
+<a class="btn btn-light btn-lg" href="resume.html">View résumé</a>
+<a class="btn btn-outline-light btn-lg" href="scratch.html">Explore the scratch page</a>
+</div>
+</div>
+<div class="col-lg-5">
+<img src="assets/portfolio-hero.svg" class="img-fluid rounded-4 shadow-lg" alt="Abstract accounting and analytics portfolio graphic">
+</div>
+</div></div></header>
+
+<section class="section-pad">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4"><div class="soft-card p-4"><p class="kicker">Education</p><h3>Business-focused</h3><p class="text-secondary mb-0">Studying accounting at Brigham Young University with coursework that combines accounting, information systems, analytics, and communication.</p></div></div>
+<div class="col-md-4"><div class="soft-card p-4"><p class="kicker">Experience</p><h3>Teaching & training</h3><p class="text-secondary mb-0">Experience teaching Portuguese in a structured missionary-training environment, adapting instruction to different learners and goals.</p></div></div>
+<div class="col-md-4"><div class="soft-card p-4"><p class="kicker">Technology</p><h3>Problem solving</h3><p class="text-secondary mb-0">Hands-on work with Excel, VBA, SQL, HTML, CSS, JavaScript, optimization, and data-focused problem solving.</p></div></div>
+</div></div></section>
+
+<section class="section-pad bg-white">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-7">
+<p class="kicker">What I bring</p><h2 class="display-6 fw-bold">Clear thinking, practical skills, and a willingness to learn.</h2>
+<p class="text-secondary fs-5">My work sits at the intersection of business and technology. I enjoy taking a complicated problem, breaking it into manageable pieces, and building a solution that is understandable and useful.</p>
+<a href="resume.html" class="btn btn-primary mt-2">See experience & skills</a>
+</div>
+<div class="col-lg-5">
+<div class="soft-card p-4">
+<h4 class="fw-bold">Core skills</h4>
+<div class="d-flex flex-wrap gap-2 mt-3">
+<span class="badge-skill">Excel</span><span class="badge-skill">VBA</span><span class="badge-skill">SQL</span><span class="badge-skill">HTML/CSS</span><span class="badge-skill">JavaScript</span><span class="badge-skill">Data Analysis</span><span class="badge-skill">Teaching</span><span class="badge-skill">Communication</span>
+</div></div></div>
+</div></div></section>
+
+<footer class="py-4"><div class="container d-flex justify-content-between flex-wrap gap-2"><span>Professional Portfolio</span><a class="link-light" href="scratch.html">Interactive project →</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
+# Portfolio Website
+
+Files:
+- index.html — professional home page
+- resume.html — HTML résumé
+- scratch.html — from-scratch HTML/CSS page (no Bootstrap)
+- scratch.css — custom stylesheet for scratch page
+- app.html — single-page Ledger Quest web app
+- styles.css — professional-page styling
+- assets/portfolio-hero.svg — local project image
+
+## Hosting
+Upload the entire folder to a GitHub repository. In GitHub:
+Settings → Pages → Deploy from a branch → main → / (root) → Save.
+
+The Tableau and YouTube embeds require an internet connection and should work once the site is hosted online.
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résumé | Accounting & Analytics</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top"><div class="container">
+<a class="navbar-brand fw-bold" href="index.html">Portfolio</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="resume.html">Résumé</a></li><li class="nav-item"><a class="nav-link" href="scratch.html">Scratch Page</a></li>
+</ul></div></div></nav>
+
+<main class="section-pad">
+<div class="container" style="max-width:1000px">
+<div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+<div><p class="kicker">Résumé</p><h1 class="display-5 fw-bold mb-1">Accounting & Analytics</h1><p class="text-secondary mb-0">Business student • Educator • Problem solver</p></div>
+<a href="index.html" class="btn btn-outline-primary">← Home</a>
+</div>
+
+<section class="soft-card p-4 p-md-5 mb-4">
+<h2 class="h4 fw-bold border-bottom pb-2">Education</h2>
+<div class="timeline mt-4">
+<div class="timeline-item"><h3 class="h5 mb-1">Brigham Young University</h3><p class="fw-semibold mb-1">Accounting</p><p class="text-secondary mb-0">Coursework includes accounting, information systems, data analytics, business communication, and optimization.</p></div>
+</div></section>
+
+<section class="soft-card p-4 p-md-5 mb-4">
+<h2 class="h4 fw-bold border-bottom pb-2">Experience</h2>
+<div class="timeline mt-4">
+<div class="timeline-item"><h3 class="h5 mb-1">Portuguese Teacher — Missionary Training Center</h3><p class="text-secondary small mb-2">Provo, Utah</p>
+<ul><li>Teach Portuguese to missionaries preparing for Portuguese-speaking assignments.</li><li>Plan and deliver lessons in an intensive, structured learning environment.</li><li>Adjust instruction based on learner progress, participation, and language needs.</li></ul></div>
+<div class="timeline-item"><h3 class="h5 mb-1">Academic & Technical Projects</h3><p class="text-secondary small mb-2">Brigham Young University</p>
+<ul><li>Built Excel/VBA solutions for data and optimization assignments.</li><li>Worked with SQL, relational database concepts, ERDs, normalization, and data quality.</li><li>Created HTML, CSS, and JavaScript projects for web-development coursework.</li></ul></div>
+</div></section>
+
+<section class="soft-card p-4 p-md-5 mb-4">
+<h2 class="h4 fw-bold border-bottom pb-2">Skills</h2>
+<div class="row g-3 mt-1">
+<div class="col-md-6"><h3 class="h6 fw-bold">Business & Analytics</h3><p class="text-secondary">Accounting fundamentals, Excel, VBA, SQL, data quality, optimization, analytical reasoning</p></div>
+<div class="col-md-6"><h3 class="h6 fw-bold">Technology</h3><p class="text-secondary">HTML, CSS, JavaScript, GitHub Pages, responsive web design, embedded data visualizations</p></div>
+<div class="col-md-6"><h3 class="h6 fw-bold">Communication</h3><p class="text-secondary">Instruction, presentation, written communication, collaboration, adapting explanations to an audience</p></div>
+<div class="col-md-6"><h3 class="h6 fw-bold">Languages</h3><p class="text-secondary">English and Portuguese</p></div>
+</div></section>
+
+<section class="soft-card p-4 p-md-5">
+<h2 class="h4 fw-bold border-bottom pb-2">Selected Strengths</h2>
+<ul class="mt-3 mb-0"><li>Breaks complicated tasks into clear, actionable steps.</li><li>Combines technical tools with strong communication.</li><li>Comfortable learning new software and iterating when the first solution is not enough.</li></ul>
+</section>
+</div></main>
+<footer class="py-4"><div class="container text-center">Professional résumé • HTML version</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
+
+body{margin:0;background:#eef4ff;color:#172033;font-family:Georgia,"Times New Roman",serif;line-height:1.65;}
+.page{max-width:1100px;margin:0 auto;padding:24px;}
+.topbar{background:#14213d;color:white;padding:22px;border-radius:0 0 18px 18px;}
+.topbar a{color:#ffffff;margin-right:18px;font-family:Arial,sans-serif;font-weight:bold;text-decoration:none;}
+.topbar a:hover{text-decoration:underline;}
+.hero-block{background:#dce8ff;padding:32px;border-radius:18px;margin-top:24px;}
+.content-block{background:white;padding:28px;border-radius:18px;margin-top:24px;box-shadow:0 8px 24px rgba(20,33,61,.08);}
+.feature-block{background:#fff8e7;padding:28px;border-left:7px solid #e0a12b;border-radius:14px;margin-top:24px;}
+img{max-width:100%;height:auto;border-radius:14px;}
+h1,h2,h3{font-family:Arial,Helvetica,sans-serif;color:#14213d;}
+h1{font-size:2.7rem;line-height:1.1;}
+table{border-collapse:collapse;width:100%;font-family:Arial,sans-serif;}
+th,td{border:1px solid #c9d3e6;padding:10px;text-align:left;}
+th{background:#14213d;color:white;}
+.button{display:inline-block;background:#2f6fed;color:white;padding:10px 16px;border-radius:9px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;}
+.button:hover{background:#245bc6;}
+.note{font-family:Arial,sans-serif;color:#526074;font-size:.95rem;}
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:14px;}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.tableau-wrap{width:100%;height:650px;overflow:hidden;border-radius:14px;background:#f6f7fa;}
+.tableau-wrap iframe{width:100%;height:100%;border:0;}
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scratch Page | Learning Web Development</title>
+<link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+<div class="topbar">
+<div class="page">
+<a href="index.html">Professional Home</a>
+<a href="resume.html">Résumé</a>
+<a href="app.html">Interactive App</a>
+</div></div>
+
+<main class="page">
+<div class="hero-block">
+<p class="note">FROM-SCRATCH HTML + CSS PAGE</p>
+<h1>Learning to Build on the Web</h1>
+<p>This page is intentionally built without Bootstrap. It demonstrates custom HTML structure, CSS styling, multimedia, anchors, and an interactive data visualization.</p>
+<p><a class="button" href="#tableau">Jump to the Tableau visualization ↓</a></p>
+</div>
+
+<div class="content-block">
+<h2>Why web development interests me</h2>
+<p>Web development is a useful combination of creativity and logic. A page can start as a simple HTML document and become an interactive experience by layering CSS and JavaScript on top.</p>
+<img src="assets/portfolio-hero.svg" alt="Custom locally created accounting and analytics illustration">
+<p class="note">This locally stored SVG is a custom project image, so it does not depend on a Bootstrap theme or an external image host.</p>
+</div>
+
+<div class="feature-block">
+<h2>My learning path</h2>
+<ol>
+<li>Build the structure
+  <ul>
+    <li>Learn headings, paragraphs, links, and images</li>
+    <li>Organize content with lists and sections</li>
+  </ul>
+</li>
+<li>Make it readable
+  <ul>
+    <li>Create a stylesheet from scratch</li>
+    <li>Use spacing, typography, color, and layout intentionally</li>
+  </ul>
+</li>
+<li>Add interaction
+  <ul>
+    <li>Embed video and data visualizations</li>
+    <li>Build a small JavaScript application</li>
+  </ul>
+</li>
+</ol>
+</div>
+
+<div class="content-block">
+<h2>Learning resource</h2>
+<p>One useful introduction to HTML and CSS is this tutorial. The video is embedded directly from YouTube.</p>
+<div class="video-wrap">
+<iframe src="https://www.youtube.com/embed/J35jug1uHzE" title="HTML CSS Tutorial for Beginners" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+</div>
+
+<div class="content-block" id="tableau">
+<h2>Live Tableau visualization</h2>
+<p>This is a live embedded Tableau Public visualization rather than a screenshot. Interact with the chart directly in the page.</p>
+<div class="tableau-wrap">
+<iframe src="https://public.tableau.com/views/RegionalSampleWorkbook/RegionalSales?:showVizHome=no" title="Tableau Regional Sales visualization"></iframe>
+</div>
+<p class="note">If the visualization takes a few seconds to appear, allow the Tableau frame to finish loading.</p>
+</div>
+
+<div class="content-block">
+<h2>Explore the interactive app</h2>
+<p>I also built a small business decision simulator with HTML, CSS, and JavaScript.</p>
+<a class="button" href="app.html">Open Ledger Quest →</a>
+</div>
+
+<div class="content-block">
+<h2>Back to the professional site</h2>
+<p><a href="index.html">Return to the professional home page</a> or <a href="resume.html">view the HTML résumé</a>.</p>
+</div>
+</main>
+</body>
+</html>
+
+:root{
+  --navy:#14213d;
+  --blue:#2f6fed;
+  --cream:#f5f7fb;
+  --ink:#172033;
+  --muted:#667085;
+  --card:#ffffff;
+}
+html{scroll-behavior:smooth;}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);}
+.navbar{background:rgba(20,33,61,.97)!important;}
+.hero{background:linear-gradient(135deg,#14213d 0%,#203d75 58%,#2f6fed 100%);color:white;padding:7rem 0 5rem;}
+.hero .lead{color:rgba(255,255,255,.82);max-width:700px;}
+.section-pad{padding:5rem 0;}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:var(--blue);}
+.soft-card{background:var(--card);border:1px solid #e6eaf0;border-radius:1rem;box-shadow:0 12px 35px rgba(20,33,61,.07);height:100%;}
+.timeline{border-left:3px solid #dbe4f5;padding-left:1.5rem;}
+.timeline-item{position:relative;margin-bottom:2rem;}
+.timeline-item:before{content:"";position:absolute;left:-1.68rem;top:.35rem;width:11px;height:11px;border-radius:50%;background:var(--blue);}
+footer{background:var(--navy);color:#cbd5e1;}
+.btn-primary{background:var(--blue);border-color:var(--blue);}
+.btn-primary:hover{background:#245bc6;border-color:#245bc6;}
+.badge-skill{background:#eaf0ff;color:#1d4ed8;border-radius:999px;padding:.5rem .75rem;font-weight:600;}
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger Quest | Business Decision Simulator</title>
+<style>
+:root{--navy:#14213d;--blue:#2f6fed;--cream:#f5f7fb;--green:#1f8a5b;--red:#c94b4b;--ink:#172033;}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#eef3ff,#f8fafc);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--navy);color:#fff;padding:22px 24px}header .nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}header a{color:white;text-decoration:none;font-weight:700}
+main{max-width:1000px;margin:40px auto;padding:0 20px}.panel{background:white;border:1px solid #e4e9f1;border-radius:20px;box-shadow:0 12px 35px rgba(20,33,61,.08);padding:30px}
+h1{font-size:clamp(2rem,5vw,3.6rem);margin:.2em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:#6a7ba8;font-size:.78rem}
+.scenario{margin-top:25px;border-top:1px solid #e6eaf0;padding-top:25px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+button{border:0;border-radius:13px;padding:16px;text-align:left;background:#eef3ff;color:#18315f;font-weight:750;cursor:pointer;transition:.15s}
+button:hover{transform:translateY(-2px);background:#dce7ff}.choice small{display:block;font-weight:500;margin-top:6px;color:#60708d}
+button:disabled{cursor:not-allowed;opacity:.55;transform:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.stat{background:#f7f9fc;border-radius:14px;padding:15px}.stat b{display:block;font-size:1.5rem;margin-top:4px}
+.feedback{margin-top:20px;padding:18px;border-radius:14px;background:#f4f7fb}.good{border-left:6px solid var(--green)}.bad{border-left:6px solid var(--red)}
+#next{display:none;margin-top:16px;background:var(--navy);color:white;text-align:center}.result{text-align:center;padding:20px;background:#f5f8ff;border-radius:16px;margin-top:20px}
+@media(max-width:650px){.stats{grid-template-columns:1fr}.panel{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a href="scratch.html">← Scratch Page</a><span>LEDGER QUEST</span></div></header>
+<main>
+<section class="panel">
+<p class="eyebrow">AI-assisted mini web app</p>
+<h1>Ledger Quest</h1>
+<p>You're running a small business. Each round presents a realistic business decision. Choose an option, manage your cash, and see how your decisions affect the business.</p>
+<div class="stats">
+<div class="stat">Cash<b id="cash">$50,000</b></div>
+<div class="stat">Reputation<b id="rep">70</b>/100</div>
+<div class="stat">Score<b id="score">0</b></div>
+</div>
+<div class="scenario">
+<p class="eyebrow" id="round">Round 1 of 5</p>
+<h2 id="title"></h2><p id="description"></p>
+<div class="choices" id="choices"></div>
+<div class="feedback" id="feedback">Choose an option to continue.</div>
+<button id="next">Next decision →</button>
+<div id="result"></div>
+</div>
+</section>
+</main>
+<script>
+const rounds=[
+{title:"A supplier offers a discount",description:"You can pay $8,000 today for inventory worth $9,000, but it would reduce your cash cushion.",choices:[
+["Take the discount","Save $1,000, but reduce liquidity.",-8000,2,20],
+["Keep cash available","Pay later at full price.",0,0,5],
+["Buy half now","Get some savings while keeping more cash.",-4000,1,10]]},
+{title:"Your website needs an upgrade",description:"Customers are abandoning the checkout page. You can invest in a better checkout experience.",choices:[
+["Spend $5,000","Expected to improve customer satisfaction.",-5000,8,20],
+["Do nothing","Keep cash, but the problem remains.",0,-6,0],
+["Build a low-cost fix","Spend $1,500 and improve the biggest issue.",-1500,4,12]]},
+{title:"A key employee receives another offer",description:"A strong employee is considering leaving. You need to decide how to respond.",choices:[
+["Give a raise","Increase annual payroll by $6,000.",-6000,7,18],
+["Offer flexible scheduling","No direct cash cost, but improves work-life balance.",0,5,12],
+["Decline","Keep costs down but risk losing experience.",0,-8,5]]},
+{title:"Quarter-end reporting",description:"You discover a small reporting error before presenting results.",choices:[
+["Correct it immediately","Transparent reporting protects trust.",-500,10,25],
+["Hide it","The short-term numbers look better, but the risk is high.",0,-25,-20],
+["Investigate before deciding","Spend time verifying the scope.",-250,6,18]]},
+{title:"You have a surprise $7,500 windfall",description:"You can reinvest, save it, or use it to pay down an obligation.",choices:[
+["Reinvest in growth","Put the money toward marketing and new customers.",-7500,6,24],
+["Keep it as a reserve","Strengthen your emergency cushion.",7500,3,14],
+["Pay down debt","Reduce future interest and financial risk.",4000,5,20]]}
+];
+let i=0,cash=50000,rep=70,score=0,answered=false;
+const $=id=>document.getElementById(id);
+function money(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(n)}
+function render(){
+answered=false;$("next").style.display="none";$("result").innerHTML="";
+$("round").textContent=`Round ${i+1} of ${rounds.length}`;
+$("title").textContent=rounds[i].title;$("description").textContent=rounds[i].description;
+$("feedback").className="feedback";$("feedback").textContent="Choose an option to continue.";
+$("choices").innerHTML="";
+rounds[i].choices.forEach((c,idx)=>{
+let b=document.createElement("button");b.className="choice";b.innerHTML=`${c[0]}<small>${c[1]}</small>`;
+b.onclick=()=>choose(idx);$("choices").appendChild(b);
+});
+updateStats();
+}
+function choose(idx){
+if(answered)return;answered=true;const c=rounds[i].choices[idx];
+cash+=c[2];rep=Math.max(0,Math.min(100,rep+c[3]));score+=c[4];
+document.querySelectorAll(".choice").forEach(b=>b.disabled=true);
+const positive=c[4]>=18;
+$("feedback").className="feedback "+(positive?"good":"bad");
+$("feedback").innerHTML=`<strong>${positive?"Strong decision.":"Trade-off accepted."}</strong> ${c[1]} Your current cash is ${money(cash)} and reputation is ${rep}/100.`;
+$("next").style.display="block";updateStats();
+}
+function updateStats(){$("cash").textContent=money(cash);$("rep").textContent=rep;$("score").textContent=score}
+$("next").onclick=()=>{i++;if(i<rounds.length)render();else finish()};
+function finish(){
+$("choices").innerHTML="";$("next").style.display="none";$("round").textContent="Simulation complete";
+$("title").textContent=score>=90?"Excellent operator":score>=65?"Solid business judgment":"Learning through trade-offs";
+$("description").textContent=`You finished with ${money(cash)} in cash, a reputation of ${rep}/100, and ${score} points.`;
+$("feedback").className="feedback good";$("feedback").innerHTML="<strong>What this demonstrates:</strong> business decisions rarely have a single perfect answer. Good decisions balance liquidity, reputation, risk, and long-term value.";
+$("result").innerHTML='<button onclick="location.reload()" style="width:100%;text-align:center;background:#14213d;color:white">Play again</button>';
+}
+render();
+</script>
+</body></html>
